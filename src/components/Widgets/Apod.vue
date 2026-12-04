@@ -48,6 +48,16 @@ export default {
       const host = this.parseAsEnvVar(this.options.hostname);
       return host ? `${host.replace(/\/+$/, '')}/apod` : widgetApiEndpoints.astronomyPictureOfTheDay;
     },
+    /* Template used to proxy NASA image URLs (which are often unreachable in some regions)
+     * Defaults to wsrv.nl; set to an empty string or false to disable proxying.
+     * For a plain `{url}` template, a downscaled variant is used for the inline image
+     * while the full-resolution variant is used for the "View HD Image" link */
+    imageProxy() {
+      if (this.options.imageProxy === false) return null;
+      const userProxy = this.options.imageProxy;
+      if (typeof userProxy === 'string') return userProxy || null;
+      return 'https://images.weserv.nl/?url={url}';
+    },
     articleUrl() {
       const base = 'https://science.nasa.gov/apod/';
       return this.date ? `${base}?date=${this.date}` : base;
@@ -56,10 +66,10 @@ export default {
       return this.mediaType === 'video';
     },
     image() {
-      return this.isVideo ? this.thumbnail : this.url || this.hdurl;
+      return this.proxyImage(this.isVideo ? this.thumbnail : this.url || this.hdurl, true);
     },
     mediaLink() {
-      return (this.isVideo ? this.url : this.hdurl || this.url) || this.articleUrl;
+      return this.proxyImage((this.isVideo ? this.url : this.hdurl || this.url) || this.articleUrl);
     },
     isTruncated() {
       return this.explanation.length > 100;
@@ -89,6 +99,19 @@ export default {
     },
     toggleShowFull() {
       this.showFullExp = !this.showFullExp;
+    },
+    /* Wrap an image URL through the configured proxy, so it loads in restricted regions.
+     * When downscale is true and the default proxy is used, cap the size for faster loading */
+    proxyImage(url, downscale = false) {
+      if (!url || !this.imageProxy) return url;
+      const encoded = encodeURIComponent(url);
+      let proxy = this.imageProxy;
+      if (downscale && proxy === 'https://images.weserv.nl/?url={url}') {
+        proxy = `${proxy}&w=1200&output=jpg`;
+      }
+      return proxy.includes('{url}')
+        ? proxy.replace('{url}', encoded)
+        : `${proxy}${encoded}`;
     },
   },
 };

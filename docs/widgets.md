@@ -1346,6 +1346,7 @@ Show the NASA Astronomy Picture of the Day. Data is fetched from [APOD](https://
 **Field** | **Type** | **Required** | **Description**
 --- | --- | --- | ---
 **`hostname`** | `string` |  _Optional_ | The URL of your own [go-apod](https://github.com/lissy93/go-apod) instance. Defaults to `https://apod.as93.net`
+**`imageProxy`** | `string` \| `false` |  _Optional_ | Template for proxying the NASA image URL, to help it load in regions where NASA's image hosts are unreachable. Include `{url}` as the placeholder for the encoded image URL. Defaults to `https://images.weserv.nl/?url={url}`. Set to `false` to load images directly.
 
 #### Example
 
@@ -1359,6 +1360,15 @@ Or, using a self-hosted instance:
 - type: apod
   options:
     hostname: https://apod.example.com
+```
+
+To use your own image proxy (or disable it):
+
+```yaml
+- type: apod
+  options:
+    imageProxy: https://your-proxy.example.com/?url={url}
+    # or: imageProxy: false
 ```
 
 #### Info
