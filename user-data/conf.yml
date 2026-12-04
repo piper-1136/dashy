@@ -1,61 +1,382 @@
-# yaml-language-server: $schema=https://raw.githubusercontent.com/Lissy93/dashy/master/src/utils/config/ConfigSchema.json
----
-# Page meta info, like heading, footer text and nav links
-pageInfo:
-  title: Dashy
-  description: Welcome to your new dashboard!
-  navLinks:
-  - title: GitHub
-    path: https://github.com/Lissy93/dashy
-  - title: Documentation
-    path: https://dashy.to/docs
-
-# Optional app settings and configuration
 appConfig:
-  theme: colorful
-
-# Main content - An array of sections, each containing an array of items
+  theme: aurora
+  disableConfigurationForNonAdmin: true
+  auth:
+    enableGuestAccess: true
+    users:
+      - user: piper
+        hash: 117001add82952a4f9f9272d1018f5d262c4da6b283ece84f8af970e65886fff
+        type: admin
+  language: zh-CN
+  layout: masonry
+  iconSize: medium
+pageInfo:
+  title: Piper‘s Home
+  description: Welcome to my dashboard!
+  navLinks:
+    - title: Email To Me
+      path: http://mail.qq.com/cgi-bin/qm_share?t=qm_mailme&email=dRgQNQUcBRAHBlsWGw
 sections:
-  - name: Getting Started
-    icon: fas fa-rocket
-    items:
-      - title: GitHub
-        description: Source Code, Issues and Pull Requests
-        url: https://github.com/lissy93/dashy
-        icon: si-github
-      - title: Docs
-        description: Configuring & Usage Documentation
-        provider: Dashy.to
-        icon: far fa-book
-        url: https://dashy.to/docs
-
-  - name: Support Dashy
-    icon: fas fa-heart
+  - name: Today
+    icon: far fa-smile-beam
     displayData:
-      itemSize: large
+      collapsed: false
+      hideForGuests: false
     widgets:
-      - type: image
-        label: Dashy is made possible thanks to our awesome sponsors
+      - type: clock
+      - type: weather-forecast
         options:
-          imagePath: https://readme-contribs.as93.net/sponsors/lissy93?perRow=5&shape=squircle
+          apiKey: efdbade728b37086877a5e83442004db
+          city: ChengDu
+      - type: exchange-rates
+        options:
+          apiKey: 82d35d4c1c9c753db15e29ce
+          inputCurrency: USD
+          outputCurrencies:
+            - CNY
+  - name: Welcome
+    icon: fas fa-hand-sparkles
+    widgets:
+      - type: iframe
+        options:
+          url: https://homepage.pipers.cn
+          frameHeight: 400
+  - name: Donate
+    icon: fas fa-hand-holding-heart
+    widgets:
+      - type: iframe
+        options:
+          url: https://donate.pipers.cn
+          frameHeight: 400
+  - name: AI Service
+    icon: fas fa-robot
     items:
-      - title: Sponsor
-        url: https://github.com/sponsors/lissy93
-        description: Sponsor @Lissy93 on GitHub to support with ongoing development of Dashy
-        icon: 🩷
-        color: '#ff78d1'
-        backgroundColor: '#c30c844a'
-
-  - name: Latest Updates
-    icon: fas fa-code-branch
-    displayData:
-      cols: 1
-      rows: 3
-      cutToHeight: true
+      - title: Open WebUI
+        description: AI-powered autonomous task execution
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/open-webui.svg
+        url: https://ai.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: New API
+        description: Centralized gateway for APIs and services
+        icon: https://api.pipers.cn/favicon.ico
+        url: https://api.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: Presenton
+        description: AI-powered presentation creation
+        icon: https://ppt.pipers.cn/favicon.ico
+        url: https://ppt.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: MCPhub
+        description: Centralized management for MCP servers
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/agentgateway.svg
+        url: https://mcp.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: Local AI
+        description: Self-hosted local LLM inference
+        icon: https://la.pipers.cn/favicon.svg
+        url: https://la.pipers.cn
+        target: newtab
+        statusCheck: true
+  - name: Joke
+    icon: fas fa-smile
     widgets:
-      - type: rss-feed
-        useProxy: true
+      - type: joke
+  - name: China Holidays
+    icon: fas fa-calendar-check
+    widgets:
+      - type: public-holidays
         options:
-          rssUrl: https://github.com/lissy93/dashy/releases.atom
-          parseLocally: true
-          limit: 5
+          country: CN
+          holidayType: all
+          monthsToShow: 4
+          lang: zh
+  - name: 天府机场航班
+    icon: fas fa-plane
+    widgets:
+      - type: flight-data
+        options:
+          airport: ZUTF
+          apiKey: 742b047086msh951e06056da019dp1bf820jsnbc889516b3c9
+          limit: 12
+          direction: all
+    displayData:
+      collapsed: true
+  - name: NASA Daily Image
+    icon: fas fa-image
+    widgets:
+      - type: apod
+  - name: News
+    icon: fas fa-heartbeat
+    widgets:
+      - type: news-headlines
+        options:
+          apiKey: I5SR7ZDjYob2d4xei8_8q5A4I2aU1jTLL4bmS7DW2shAgTAm
+          country: CN
+          category: world
+          lang: zh
+          count: 5
+          hideImages: true
+  - name: Personal & Finance
+    icon: fas fa-user
+    items:
+      - title: Actual
+        description: Personal finance and budgeting
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/actual-budget.svg
+        url: https://money.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: Vaultwarden
+        description: Secure password and credential management
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/vaultwarden.svg
+        url: https://pw.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: Blog
+        description: Personal blog and articles
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/blogger.svg
+        url: https://blog.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: Wallos
+        description: Subscription and recurring expense management
+        icon: https://wallos.pipers.cn/images/wallossolid.png
+        url: https://wallos.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: Resume
+        description: Free and open-source resume builder
+        icon: https://cv.pipers.cn/favicon.svg
+        url: https://cv.pipers.cn
+        target: newtab
+        statusCheck: true
+  - name: Home & Storage
+    icon: fas fa-house
+    items:
+      - title: NAS
+        description: Network storage and file management
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/qnap.svg
+        url: https://cloud.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: immich
+        description: Self-hosted photo and video management
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/immich.svg
+        url: https://photo.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: PiperHub
+        description: Self-hosted image hosting and sharing
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/chevereto.svg
+        url: https://img.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: Wake On LAN
+        description: Wake devices remotely over the network
+        icon: fas fa-network-wired
+        url: https://wol.pipers.cn/
+        target: newtab
+        statusCheck: true
+  - name: Dev & Infrastructure
+    icon: fas fa-laptop-code
+    items:
+      - title: Code Server
+        description: Powerful code editing and development
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/vscode.svg
+        url: https://code.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: WebVM
+        description: Linux virtual machine in the browser
+        icon: https://fastly.jsdelivr.net/gh/leaningtech/webvm@main/favicon.ico
+        url: https://vm.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: DDNS-GO
+        description: Dynamic DNS service
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/ddns-updater.svg
+        url: https://dd.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: Web SSH
+        description: Browser-based SSH terminal
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/terminal.svg
+        url: https://ssh.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: Authentik
+        description: Identity provider and authentication management
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/authentik.svg
+        url: https://auth.pipers.cn
+        target: newtab
+        statusCheck: true
+  - name: Monitoring & Ops
+    icon: fas fa-heartbeat
+    items:
+      - title: Beszel
+        description: Lightweight server monitoring and metrics
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/beszel.svg
+        url: https://beszel.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: Uptime Kuma
+        description: Self-hosted uptime monitoring and alerts
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/uptime-kuma.svg
+        url: https://up.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: n8n
+        description: Workflow automation and integrations
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/n8n.svg
+        url: https://nn.pipers.cn/
+        target: newtab
+        statusCheck: true
+      - title: Certd
+        description: Automated SSL certificate management and renewal
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/cert-warden.svg
+        url: https://cert.pipers.cn
+        target: newtab
+        statusCheck: true
+  - name: File & Productivity
+    icon: fas fa-folder-open
+    items:
+      - title: ConvertX
+        description: Convert files between different formats
+        icon: https://convertx.pipers.cn/favicon.ico
+        url: https://convertx.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: PairDrop
+        description: Simple file sharing between devices
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/drop.svg
+        url: https://drop.pipers.cn/
+        target: newtab
+        statusCheck: true
+      - title: Stirling PDF
+        description: PDF editing and document tools
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/stirling-pdf.svg
+        url: https://pdf.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: Etherpad
+        description: Real-time collaborative online editor
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/etherpad.svg
+        url: https://pad.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: LaTeX Editor
+        description: Online LaTeX document editor
+        icon: https://latex.pipers.cn/favicon.svg
+        url: https://latex.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: draw.io
+        description: Diagramming and visual design
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/draw-io.svg
+        url: https://flow.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: OnlyOffice
+        description: Online office suite for documents and spreadsheets
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/onlyoffice.svg
+        url: https://office.pipers.cn/example/?userid=uid-1&lang=zh
+        target: newtab
+        statusCheck: true
+      - title: FileCodeBox
+        description: File storage and management
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/box.svg
+        url: https://filebox.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: Excalidraw
+        description: Collaborative whiteboard and diagramming
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/excalidraw.svg
+        url: https://mind.pipers.cn
+        target: newtab
+        statusCheck: true
+  - name: Services & Utilities
+    icon: fas fa-toolbox
+    items:
+      - title: Proxy Download
+        description: Proxy-based file downloading
+        icon: https://cdn.simpleicons.org/lightning
+        url: https://o-o.men
+        target: newtab
+        statusCheck: true
+      - title: SearXNG
+        description: Privacy-respecting metasearch engine
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/searxng.svg
+        url: https://so.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: IT Tools
+        description: Useful tools for developers and IT
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/it-tools.svg
+        url: https://tool.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: Typebot Builder
+        description: Admin panel for building chatbots and forms
+        icon: https://fa.pipers.cn/favicon.svg
+        url: https://fa.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: Typebot Viewer
+        description: Frontend for published forms and chatbots
+        icon: https://form.pipers.cn/favicon.svg
+        url: https://form.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: Outline
+        description: Team knowledge base and documentation
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/outline.svg
+        url: https://ol.pipers.cn
+        target: newtab
+        statusCheck: true
+  - name: Entertainment & Media
+    icon: fas fa-photo-video
+    items:
+      - title: MoonTV
+        description: Online streaming and video entertainment
+        icon: https://tv.pipers.cn/favicon.ico
+        url: https://tv.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: 2048 Games
+        description: Classic 2048 puzzle game
+        icon: https://fastly.jsdelivr.net/gh/PapirusDevelopmentTeam/papirus_icons/src/games_2048.svg
+        url: https://2048.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: DIY Avatar
+        description: Create and customize your own avatars
+        icon: https://diy.pipers.cn/assets/logo.f5999a59.svg
+        url: https://diy.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: Logoly
+        description: Simple open-source logo generator
+        icon: fas fa-pen-nib
+        url: https://logo.pipers.cn
+        target: newtab
+        statusCheck: true
+      - title: NewsNow
+        description: Real-time news aggregation
+        icon: https://news.pipers.cn/icon.svg
+        url: https://news.pipers.cn
+        target: newtab
+        statusCheck: true
+  - name: Beian
+    displayData:
+      cols: 5
+      rows: 1
+      collapsed: false
+    widgets:
+      - type: iframe
+        options:
+          url: https://beian.pipers.cn
+          frameHeight: 40
+pages: []
