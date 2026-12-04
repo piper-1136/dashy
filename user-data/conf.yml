@@ -262,12 +262,6 @@ sections:
         url: https://convertx.pipers.cn
         target: newtab
         statusCheck: false
-      - title: PairDrop
-        description: Simple file sharing between devices
-        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/drop.svg
-        url: https://drop.pipers.cn/
-        target: newtab
-        statusCheck: false
       - title: Stirling PDF
         description: PDF editing and document tools
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/stirling-pdf.svg
@@ -323,12 +317,6 @@ sections:
         description: Proxy-based file downloading
         icon: https://cdn.simpleicons.org/lightning
         url: https://o-o.men
-        target: newtab
-        statusCheck: false
-      - title: SearXNG
-        description: Privacy-respecting metasearch engine
-        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/searxng.svg
-        url: https://so.pipers.cn
         target: newtab
         statusCheck: false
       - title: IT Tools
