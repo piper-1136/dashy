@@ -43,7 +43,46 @@ sections:
         options:
           url: https://donate.pipers.cn
           frameHeight: 400
-  - name: AI Service
+  - name: Joke
+    icon: fas fa-smile
+    widgets:
+      - type: joke
+  - name: China Holidays
+    icon: fas fa-calendar-check
+    widgets:
+      - type: public-holidays
+        options:
+          country: CN
+          holidayType: all
+          monthsToShow: 4
+          lang: zh
+  - name: 天府机场航班
+    icon: fas fa-plane
+    widgets:
+      - type: flight-data
+        options:
+          airport: ZUTF
+          apiKey: 742b047086msh951e06056da019dp1bf820jsnbc889516b3c9
+          limit: 12
+          direction: all
+    displayData:
+      collapsed: true
+  - name: NASA Daily Image
+    icon: fas fa-image
+    widgets:
+      - type: apod
+  - name: News
+    icon: fas fa-newspaper
+    widgets:
+      - type: news-headlines
+        options:
+          apiKey: I5SR7ZDjYob2d4xei8_8q5A4I2aU1jTLL4bmS7DW2shAgTAm
+          country: CN
+          category: world
+          lang: zh
+          count: 5
+          hideImages: true
+  - name: AI & Automation
     icon: fas fa-robot
     items:
       - title: Open WebUI
@@ -76,64 +115,46 @@ sections:
         url: https://la.pipers.cn
         target: newtab
         statusCheck: false
-  - name: Joke
-    icon: fas fa-smile
-    widgets:
-      - type: joke
-  - name: China Holidays
-    icon: fas fa-calendar-check
-    widgets:
-      - type: public-holidays
-        options:
-          country: CN
-          holidayType: all
-          monthsToShow: 4
-          lang: zh
-  - name: 天府机场航班
-    icon: fas fa-plane
-    widgets:
-      - type: flight-data
-        options:
-          airport: ZUTF
-          apiKey: 742b047086msh951e06056da019dp1bf820jsnbc889516b3c9
-          limit: 12
-          direction: all
-    displayData:
-      collapsed: true
-  - name: NASA Daily Image
-    icon: fas fa-image
-    widgets:
-      - type: apod
-  - name: News
-    icon: fas fa-heartbeat
-    widgets:
-      - type: news-headlines
-        options:
-          apiKey: I5SR7ZDjYob2d4xei8_8q5A4I2aU1jTLL4bmS7DW2shAgTAm
-          country: CN
-          category: world
-          lang: zh
-          count: 5
-          hideImages: true
-  - name: Personal & Finance
-    icon: fas fa-user
+      - title: n8n
+        description: Workflow automation and integrations
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/n8n.svg
+        url: https://nn.pipers.cn/
+        target: newtab
+        statusCheck: false
+      - title: Typebot Builder
+        description: Admin panel for building chatbots and forms
+        icon: https://fa.pipers.cn/favicon.svg
+        url: https://fa.pipers.cn
+        target: newtab
+        statusCheck: false
+      - title: Typebot Viewer
+        description: Frontend for published forms and chatbots
+        icon: https://form.pipers.cn/favicon.svg
+        url: https://form.pipers.cn
+        target: newtab
+        statusCheck: false
+  - name: Personal
+    icon: fas fa-id-card
+    items:
+      - title: Blog
+        description: Personal blog and articles
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/blogger.svg
+        url: https://blog.pipers.cn
+        target: newtab
+        statusCheck: false
+      - title: Resume
+        description: Free and open-source resume builder
+        icon: https://cv.pipers.cn/favicon.svg
+        url: https://cv.pipers.cn
+        target: newtab
+        statusCheck: false
+  - name: Finance
+    icon: fas fa-wallet
     items:
       - title: Actual
         description: Personal finance and budgeting
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/actual-budget.svg
         url: https://money.pipers.cn
-        target: newtab
-        statusCheck: false
-      - title: Vaultwarden
-        description: Secure password and credential management
-        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/vaultwarden.svg
-        url: https://pw.pipers.cn
-        target: newtab
-        statusCheck: false
-      - title: Blog
-        description: Personal blog and articles
-        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/blogger.svg
-        url: https://blog.pipers.cn
         target: newtab
         statusCheck: false
       - title: Wallos
@@ -142,10 +163,25 @@ sections:
         url: https://wallos.pipers.cn
         target: newtab
         statusCheck: false
-      - title: Resume
-        description: Free and open-source resume builder
-        icon: https://cv.pipers.cn/favicon.svg
-        url: https://cv.pipers.cn
+  - name: Security
+    icon: fas fa-shield-halved
+    items:
+      - title: Vaultwarden
+        description: Secure password and credential management
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/vaultwarden.svg
+        url: https://pw.pipers.cn
+        target: newtab
+        statusCheck: false
+      - title: Authentik
+        description: Identity provider and authentication management
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/authentik.svg
+        url: https://auth.pipers.cn
+        target: newtab
+        statusCheck: false
+      - title: Certd
+        description: Automated SSL certificate management and renewal
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/cert-warden.svg
+        url: https://cert.pipers.cn
         target: newtab
         statusCheck: false
   - name: Home & Storage
@@ -202,12 +238,6 @@ sections:
         url: https://ssh.pipers.cn
         target: newtab
         statusCheck: false
-      - title: Authentik
-        description: Identity provider and authentication management
-        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/authentik.svg
-        url: https://auth.pipers.cn
-        target: newtab
-        statusCheck: false
   - name: Monitoring & Ops
     icon: fas fa-heartbeat
     items:
@@ -223,19 +253,7 @@ sections:
         url: https://up.pipers.cn
         target: newtab
         statusCheck: false
-      - title: n8n
-        description: Workflow automation and integrations
-        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/n8n.svg
-        url: https://nn.pipers.cn/
-        target: newtab
-        statusCheck: false
-      - title: Certd
-        description: Automated SSL certificate management and renewal
-        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/cert-warden.svg
-        url: https://cert.pipers.cn
-        target: newtab
-        statusCheck: false
-  - name: File & Productivity
+  - name: Files & Productivity
     icon: fas fa-folder-open
     items:
       - title: ConvertX
@@ -274,6 +292,12 @@ sections:
         url: https://flow.pipers.cn
         target: newtab
         statusCheck: false
+      - title: Excalidraw
+        description: Collaborative whiteboard and diagramming
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/excalidraw.svg
+        url: https://mind.pipers.cn
+        target: newtab
+        statusCheck: false
       - title: OnlyOffice
         description: Online office suite for documents and spreadsheets
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/onlyoffice.svg
@@ -286,10 +310,10 @@ sections:
         url: https://filebox.pipers.cn
         target: newtab
         statusCheck: false
-      - title: Excalidraw
-        description: Collaborative whiteboard and diagramming
-        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/excalidraw.svg
-        url: https://mind.pipers.cn
+      - title: Outline
+        description: Team knowledge base and documentation
+        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/outline.svg
+        url: https://ol.pipers.cn
         target: newtab
         statusCheck: false
   - name: Services & Utilities
@@ -313,31 +337,19 @@ sections:
         url: https://tool.pipers.cn
         target: newtab
         statusCheck: false
-      - title: Typebot Builder
-        description: Admin panel for building chatbots and forms
-        icon: https://fa.pipers.cn/favicon.svg
-        url: https://fa.pipers.cn
-        target: newtab
-        statusCheck: false
-      - title: Typebot Viewer
-        description: Frontend for published forms and chatbots
-        icon: https://form.pipers.cn/favicon.svg
-        url: https://form.pipers.cn
-        target: newtab
-        statusCheck: false
-      - title: Outline
-        description: Team knowledge base and documentation
-        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/outline.svg
-        url: https://ol.pipers.cn
-        target: newtab
-        statusCheck: false
-  - name: Entertainment & Media
-    icon: fas fa-photo-video
+  - name: Entertainment
+    icon: fas fa-gamepad
     items:
       - title: MoonTV
         description: Online streaming and video entertainment
         icon: https://tv.pipers.cn/favicon.ico
         url: https://tv.pipers.cn
+        target: newtab
+        statusCheck: false
+      - title: NewsNow
+        description: Real-time news aggregation
+        icon: https://news.pipers.cn/icon.svg
+        url: https://news.pipers.cn
         target: newtab
         statusCheck: false
       - title: 2048 Games
@@ -356,12 +368,6 @@ sections:
         description: Simple open-source logo generator
         icon: fas fa-pen-nib
         url: https://logo.pipers.cn
-        target: newtab
-        statusCheck: false
-      - title: NewsNow
-        description: Real-time news aggregation
-        icon: https://news.pipers.cn/icon.svg
-        url: https://news.pipers.cn
         target: newtab
         statusCheck: false
   - name: Beian
