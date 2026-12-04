@@ -22,6 +22,7 @@ Dashy has support for displaying dynamic content in the form of widgets. There a
   - [Email Aliases (addy.io)](#addyio)
   - [Vulnerability Feed](#vulnerability-feed)
   - [Exchange Rates](#exchange-rates)
+  - [Market Pulse](#market-pulse)
   - [Gold Price](#gold-price)
   - [Stock Index](#stock-index)
   - [Bitcoin Price](#bitcoin-price)
@@ -818,6 +819,37 @@ Display current FX rates in your native currency. Hover over a row to view more 
 - **Price**: 🟠 Free plan (up to 100,000 requests/ month)
 - **Host**: Managed Instance Only
 - **Privacy**: _See [ExchangeRateAPI Privacy Policy](https://www.exchangerate-api.com/terms)_
+
+---
+
+### Market Pulse
+
+A compact, unified panel showing four live figures in a consistent layout, refreshed together with a single refresh button: the USD→CNY exchange rate, the gold spot price per gram, a stock index (defaults to ChiNext), and the Bitcoin price. All sources are CORS-friendly and require no backend, so it works on static hosting.
+
+#### Options
+
+**Field** | **Type** | **Required** | **Description**
+--- | --- | --- | ---
+**`apiKey`** | `string` | **Optional** | API key for [exchangerate-api.com](https://www.exchangerate-api.com/), used for the USD→CNY rate
+**`secid`** | `string` | **Optional** | East Money security ID for the index (`market.code`, `0`=Shenzhen, `1`=Shanghai). Defaults to `0.399006` (ChiNext)
+**`indexName`** | `string` | **Optional** | Overrides the display name of the index
+
+#### Example
+
+```yaml
+- type: market-pulse
+  updateInterval: 60
+  options:
+    apiKey: xxxxxxxxxxxxxxxxxxxxxxxx
+    secid: 0.399006
+```
+
+#### Info
+
+- **CORS**: 🟢 Enabled (all sources)
+- **Auth**: 🟢 Not Required
+- **Price**: 🟢 Free
+- **Sources**: ExchangeRate-API, gold-api.com, East Money, Binance
 
 ---
 

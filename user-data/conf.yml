@@ -24,20 +24,11 @@ sections:
       hideForGuests: false
     widgets:
       - type: clock
-      - type: exchange-rates
+      - type: market-pulse
+        updateInterval: 60
         options:
           apiKey: 82d35d4c1c9c753db15e29ce
-          inputCurrency: USD
-          outputCurrencies:
-            - CNY
-      - type: gold-price
-        updateInterval: 120
-      - type: stock-index
-        updateInterval: 30
-        options:
           secid: 0.399006
-      - type: bitcoin-price
-        updateInterval: 60
   - name: Welcome
     icon: fas fa-hand-sparkles
     widgets:

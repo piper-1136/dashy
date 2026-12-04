@@ -106,6 +106,7 @@ const COMPAT = {
   image: 'ImageWidget',
   joke: 'Jokes',
   linkding: 'Linkding',
+  'market-pulse': 'MarketPulse',
   'live-tennis': 'LiveTennis',
   'minecraft-status': 'MinecraftStatus',
   'mullvad-status': 'MullvadStatus',
