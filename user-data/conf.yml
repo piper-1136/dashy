@@ -56,31 +56,31 @@ sections:
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/open-webui.svg
         url: https://ai.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: New API
         description: Centralized gateway for APIs and services
         icon: https://api.pipers.cn/favicon.ico
         url: https://api.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: Presenton
         description: AI-powered presentation creation
         icon: https://ppt.pipers.cn/favicon.ico
         url: https://ppt.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: MCPhub
         description: Centralized management for MCP servers
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/agentgateway.svg
         url: https://mcp.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: Local AI
         description: Self-hosted local LLM inference
         icon: https://la.pipers.cn/favicon.svg
         url: https://la.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
   - name: Joke
     icon: fas fa-smile
     widgets:
@@ -128,31 +128,31 @@ sections:
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/actual-budget.svg
         url: https://money.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: Vaultwarden
         description: Secure password and credential management
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/vaultwarden.svg
         url: https://pw.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: Blog
         description: Personal blog and articles
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/blogger.svg
         url: https://blog.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: Wallos
         description: Subscription and recurring expense management
         icon: https://wallos.pipers.cn/images/wallossolid.png
         url: https://wallos.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: Resume
         description: Free and open-source resume builder
         icon: https://cv.pipers.cn/favicon.svg
         url: https://cv.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
   - name: Home & Storage
     icon: fas fa-house
     items:
@@ -161,25 +161,25 @@ sections:
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/qnap.svg
         url: https://cloud.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: immich
         description: Self-hosted photo and video management
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/immich.svg
         url: https://photo.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: PiperHub
         description: Self-hosted image hosting and sharing
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/chevereto.svg
         url: https://img.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: Wake On LAN
         description: Wake devices remotely over the network
         icon: fas fa-network-wired
         url: https://wol.pipers.cn/
         target: newtab
-        statusCheck: true
+        statusCheck: false
   - name: Dev & Infrastructure
     icon: fas fa-laptop-code
     items:
@@ -188,31 +188,31 @@ sections:
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/vscode.svg
         url: https://code.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: WebVM
         description: Linux virtual machine in the browser
         icon: https://fastly.jsdelivr.net/gh/leaningtech/webvm@main/favicon.ico
         url: https://vm.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: DDNS-GO
         description: Dynamic DNS service
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/ddns-updater.svg
         url: https://dd.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: Web SSH
         description: Browser-based SSH terminal
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/terminal.svg
         url: https://ssh.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: Authentik
         description: Identity provider and authentication management
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/authentik.svg
         url: https://auth.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
   - name: Monitoring & Ops
     icon: fas fa-heartbeat
     items:
@@ -221,25 +221,25 @@ sections:
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/beszel.svg
         url: https://beszel.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: Uptime Kuma
         description: Self-hosted uptime monitoring and alerts
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/uptime-kuma.svg
         url: https://up.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: n8n
         description: Workflow automation and integrations
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/n8n.svg
         url: https://nn.pipers.cn/
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: Certd
         description: Automated SSL certificate management and renewal
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/cert-warden.svg
         url: https://cert.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
   - name: File & Productivity
     icon: fas fa-folder-open
     items:
@@ -248,55 +248,55 @@ sections:
         icon: https://convertx.pipers.cn/favicon.ico
         url: https://convertx.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: PairDrop
         description: Simple file sharing between devices
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/drop.svg
         url: https://drop.pipers.cn/
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: Stirling PDF
         description: PDF editing and document tools
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/stirling-pdf.svg
         url: https://pdf.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: Etherpad
         description: Real-time collaborative online editor
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/etherpad.svg
         url: https://pad.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: LaTeX Editor
         description: Online LaTeX document editor
         icon: https://latex.pipers.cn/favicon.svg
         url: https://latex.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: draw.io
         description: Diagramming and visual design
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/draw-io.svg
         url: https://flow.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: OnlyOffice
         description: Online office suite for documents and spreadsheets
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/onlyoffice.svg
         url: https://office.pipers.cn/example/?userid=uid-1&lang=zh
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: FileCodeBox
         description: File storage and management
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/box.svg
         url: https://filebox.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: Excalidraw
         description: Collaborative whiteboard and diagramming
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/excalidraw.svg
         url: https://mind.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
   - name: Services & Utilities
     icon: fas fa-toolbox
     items:
@@ -305,37 +305,37 @@ sections:
         icon: https://cdn.simpleicons.org/lightning
         url: https://o-o.men
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: SearXNG
         description: Privacy-respecting metasearch engine
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/searxng.svg
         url: https://so.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: IT Tools
         description: Useful tools for developers and IT
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/it-tools.svg
         url: https://tool.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: Typebot Builder
         description: Admin panel for building chatbots and forms
         icon: https://fa.pipers.cn/favicon.svg
         url: https://fa.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: Typebot Viewer
         description: Frontend for published forms and chatbots
         icon: https://form.pipers.cn/favicon.svg
         url: https://form.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: Outline
         description: Team knowledge base and documentation
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/outline.svg
         url: https://ol.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
   - name: Entertainment & Media
     icon: fas fa-photo-video
     items:
@@ -344,31 +344,31 @@ sections:
         icon: https://tv.pipers.cn/favicon.ico
         url: https://tv.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: 2048 Games
         description: Classic 2048 puzzle game
         icon: https://fastly.jsdelivr.net/gh/PapirusDevelopmentTeam/papirus_icons/src/games_2048.svg
         url: https://2048.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: DIY Avatar
         description: Create and customize your own avatars
         icon: https://diy.pipers.cn/assets/logo.f5999a59.svg
         url: https://diy.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: Logoly
         description: Simple open-source logo generator
         icon: fas fa-pen-nib
         url: https://logo.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
       - title: NewsNow
         description: Real-time news aggregation
         icon: https://news.pipers.cn/icon.svg
         url: https://news.pipers.cn
         target: newtab
-        statusCheck: true
+        statusCheck: false
   - name: Beian
     displayData:
       cols: 5
