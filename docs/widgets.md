@@ -22,6 +22,9 @@ Dashy has support for displaying dynamic content in the form of widgets. There a
   - [Email Aliases (addy.io)](#addyio)
   - [Vulnerability Feed](#vulnerability-feed)
   - [Exchange Rates](#exchange-rates)
+  - [Gold Price](#gold-price)
+  - [Stock Index](#stock-index)
+  - [Bitcoin Price](#bitcoin-price)
   - [Public Holidays](#public-holidays)
   - [Covid-19 Status](#covid-19-status)
   - [Sports Scores](#sports-scores)
@@ -815,6 +818,82 @@ Display current FX rates in your native currency. Hover over a row to view more 
 - **Price**: 🟠 Free plan (up to 100,000 requests/ month)
 - **Host**: Managed Instance Only
 - **Privacy**: _See [ExchangeRateAPI Privacy Policy](https://www.exchangerate-api.com/terms)_
+
+---
+
+### Gold Price
+
+Displays the current gold spot price converted to CNY per gram. Data is fetched from [gold-api.com](https://gold-api.com) (USD per troy ounce), and converted to CNY per gram using live FX rates.
+
+#### Options
+
+No options are required. The price is shown in CNY per gram, with the USD/oz price beneath it.
+
+#### Example
+
+```yaml
+- type: gold-price
+  updateInterval: 120
+```
+
+#### Info
+
+- **CORS**: 🟢 Enabled
+- **Auth**: 🟢 Not Required
+- **Price**: 🟢 Free
+- **Privacy**: _See [gold-api.com](https://gold-api.com) and [ExchangeRate-API](https://www.exchangerate-api.com/terms)_
+
+---
+
+### Stock Index
+
+Displays a live stock index value with its change for the day. Useful for Chinese indices such as ChiNext (创业板指). Data is fetched from [East Money](https://quote.eastmoney.com) (CORS enabled, so works with static front-end hosting).
+
+#### Options
+
+**Field** | **Type** | **Required** | **Description**
+--- | --- | --- | ---
+**`secid`** | `string` | **Optional** | The East Money security ID: `market.code`, where market `0` = Shenzhen and `1` = Shanghai. Defaults to `0.399006` (创业板指 / ChiNext). Others: `1.000001` (上证指数), `0.399001` (深证成指), `1.000300` (沪深300), `1.000688` (科创50)
+**`name`** | `string` | **Optional** | Overrides the display name of the index
+
+#### Example
+
+```yaml
+- type: stock-index
+  updateInterval: 30
+  options:
+    secid: 0.399006
+```
+
+#### Info
+
+- **CORS**: 🟢 Enabled
+- **Auth**: 🟢 Not Required
+- **Price**: 🟢 Free
+
+---
+
+### Bitcoin Price
+
+Displays the current Bitcoin price in CNY (and USD). Data is fetched from [Binance](https://www.binance.com) (BTC/USDT) and converted to CNY using live FX rates.
+
+#### Options
+
+No options are required. The widget shows both CNY and USD prices.
+
+#### Example
+
+```yaml
+- type: bitcoin-price
+  updateInterval: 60
+```
+
+#### Info
+
+- **CORS**: 🟢 Enabled
+- **Auth**: 🟢 Not Required
+- **Price**: 🟢 Free
+- **Privacy**: _See [Binance Privacy Policy](https://www.binance.com/en/privacy) and [ExchangeRate-API](https://www.exchangerate-api.com/terms)_
 
 ---
 

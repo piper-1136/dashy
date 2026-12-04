@@ -216,6 +216,10 @@ Dashy supports [Widgets](/docs/widgets.md) for displaying dynamic content. Below
 | [Vulnerability Feed](/docs/widgets.md#vulnerability-feed) | `https://services.nvd.nist.gov/rest/json/cves/2.0` | [NIST Privacy Policy](https://www.nist.gov/privacy-policy) |
 | [Exchange Rate](/docs/widgets.md#exchange-rates) | `https://v6.exchangerate-api.com` | [ExchangeRateAPI Privacy Policy](https://www.exchangerate-api.com/terms) |
 | | `https://raw.githubusercontent.com/Lissy93/currency-flags` | [GitHub's Privacy Policy](https://docs.github.com/en/github/site-policy/github-privacy-statement) |
+| [Gold Price](/docs/widgets.md#gold-price) | `https://api.gold-api.com` | [gold-api.com](https://gold-api.com) |
+| [Stock Index](/docs/widgets.md#stock-index) | `https://push2.eastmoney.com` | [East Money Privacy Policy](https://www.eastmoney.com/privacy.html) |
+| [Bitcoin Price](/docs/widgets.md#bitcoin-price) | `https://data-api.binance.vision` | [Binance Privacy Policy](https://www.binance.com/en/privacy) |
+| | `https://api.exchangerate-api.com` | [ExchangeRate-API Privacy Policy](https://www.exchangerate-api.com/terms) |
 | [Public Holidays](/docs/widgets.md#public-holidays) | `https://kayaposoft.com` | [jurajmajer/enrico](https://github.com/jurajmajer/enrico) |
 | [Covid-19 Status](/docs/widgets.md#covid-19-status) | `https://disease.sh/v3/covid-19` | [disease-sh/api](https://github.com/disease-sh/api) |
 | [Sports Scores](/docs/widgets.md#sports-scores) | `https://thesportsdb.com` | No Policy Available |
