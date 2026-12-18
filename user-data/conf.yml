@@ -56,17 +56,6 @@ sections:
           holidayType: all
           monthsToShow: 4
           lang: zh
-  - name: 天府机场航班
-    icon: fas fa-plane
-    widgets:
-      - type: flight-data
-        options:
-          airport: ZUTF
-          apiKey: 742b047086msh951e06056da019dp1bf820jsnbc889516b3c9
-          limit: 12
-          direction: all
-    displayData:
-      collapsed: true
   - name: NASA Daily Image
     icon: fas fa-image
     widgets:
@@ -289,7 +278,7 @@ sections:
       - title: Excalidraw
         description: Collaborative whiteboard and diagramming
         icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/excalidraw.svg
-        url: https://mind.pipers.cn
+        url: https://draw.pipers.cn
         target: newtab
         statusCheck: false
       - title: OnlyOffice
