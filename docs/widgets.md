@@ -325,7 +325,7 @@ Outlook | Settings → Calendar → _Shared calendars_ → **Publish a calendar*
 
 #### Keeping your URL private
 
-A calendar URL is a password in disguise: anyone who has it can read your calendar. Since widget options are sent to the browser, don't put a secret feed URL directly in your config if other people can view your dashboard. Instead, set it as an environment variable prefixed with `DASHY_`, and reference the name:
+A calendar URL is a password in disguise: anyone who has it can read your calendar. Widget options are sent to the browser, so rather than putting a secret feed URL directly in your config, set it as an environment variable prefixed with `DASHY_`, and reference the name:
 
 ```yaml
 - type: calendar
@@ -333,7 +333,7 @@ A calendar URL is a password in disguise: anyone who has it can read your calend
     calendarUrl: DASHY_MY_CALENDAR
 ```
 
-The proxy substitutes the real value server-side, so the URL never reaches the browser.
+The proxy substitutes the real value server-side, so the URL stays out of your config and the browser. Anyone who can use your dashboard can still get it through the proxy though, see the [security docs](/docs/security.md#the-cors-proxy-uses-widget-env-var-secrets).
 
 #### Info
 
@@ -1893,6 +1893,8 @@ Show minecraft server status
 **`showMods`**    | `boolean` | _Optional_ | Display mod list if available
 **`showPlayers`** | `boolean` | _Optional_ | Display player list if available
 **`showPlugins`** | `boolean` | _Optional_ | Display plugin list if available
+**`provider`**    | `string`  | _Optional_ | Status API to use, either `mcsrvstat` or `mcapi`. (default `mcsrvstat`)
+**`showLatency`** | `boolean` | _Optional_ | Display latency, as measured from the status API's server. Only available with `provider: mcapi`. (default false)
 
 #### Example
 
@@ -1911,7 +1913,7 @@ Show minecraft server status
 - **CORS**: 🟢 Enabled
 - **Auth**: 🟢 Not Required
 - **Price**: 🟢 Free 
-- **Host**: [Minecraft Server Status](https://mcsrvstat.us/)
+- **Host**: [Minecraft Server Status](https://mcsrvstat.us/) or [MCAPI.TR](https://mcapi.tr/)
 - **Privacy**: _See [Minecraft Server Status FAQ](https://mcsrvstat.us/faq)_
 
 ---
