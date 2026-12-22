@@ -314,6 +314,12 @@ sections:
         url: https://tool.pipers.cn
         target: newtab
         statusCheck: false
+      - title: Screengo
+        description: Screen sharing and recording
+        icon: https://o.pipers.cn/favicon.ico
+        url: https://o.pipers.cn/
+        target: newtab
+        statusCheck: false
   - name: Entertainment
     icon: fas fa-gamepad
     items:
