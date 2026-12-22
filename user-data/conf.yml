@@ -314,8 +314,8 @@ sections:
         url: https://tool.pipers.cn
         target: newtab
         statusCheck: false
-      - title: Screengo
-        description: Screen sharing and recording
+      - title: Screego
+        description: Screen sharing for developers
         icon: https://o.pipers.cn/favicon.ico
         url: https://o.pipers.cn/
         target: newtab
