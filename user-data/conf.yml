@@ -205,19 +205,19 @@ sections:
     items:
       - title: HK
         description: Webtop remote desktop (Hong Kong)
-        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/linuxserver.svg
+        icon: 🇭🇰
         url: https://linux.pipers.cn
         target: newtab
         statusCheck: false
       - title: China Mainland
         description: Webtop remote desktop (China Mainland)
-        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/linuxserver.svg
+        icon: 🇨🇳
         url: https://t.pipers.cn
         target: newtab
         statusCheck: false
       - title: Home
         description: Webtop remote desktop (at home)
-        icon: https://fastly.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/linuxserver.svg
+        icon: 🏠
         url: https://a.pipers.cn
         target: newtab
         statusCheck: false
