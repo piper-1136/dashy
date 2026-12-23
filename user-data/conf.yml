@@ -205,13 +205,13 @@ sections:
     items:
       - title: HK
         description: Webtop remote desktop (Hong Kong)
-        icon: 🇭🇰
+        icon: https://flagcdn.com/hk.svg
         url: https://linux.pipers.cn
         target: newtab
         statusCheck: false
       - title: China Mainland
         description: Webtop remote desktop (China Mainland)
-        icon: 🇨🇳
+        icon: https://flagcdn.com/cn.svg
         url: https://t.pipers.cn
         target: newtab
         statusCheck: false
